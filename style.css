@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: url('https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif');
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  user-select: none;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 2rem;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+}
+
+.links img {
+  margin-right: 2rem;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  margin: 0.5rem 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.bio {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.links {
+  position: relative;
+  font-family: inherit;
+  width: 100%;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  align-items: center;
+  height: 6vh;
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  border-radius: 0.8em;
+  cursor: pointer;
+  border: none;
+  display: flex;
+  background: linear-gradient(to right, #8e2de2, #4a00e0);
+  justify-content: center;
+  overflow: hidden;
+}
+
+.links li {
+  list-style: none;
+  color: white;
+}
+
+.links span {
+  position: relative;
+  z-index: 10;
+  transition: color 0.4s;
+  display: inline-flex;
+  align-items: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  height: 3rem;
+  text-align: center;
+}
+
+.links::before,
+.links::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.links-container a {
+  color: white;
+  text-decoration: none;
+}
+
+.links::before {
+  content: "";
+  background: #222121ff;
+  width: 120%;
+  left: -10%;
+  transform: skew(30deg);
+  transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.links:hover::before {
+  transform: translate3d(100%, 0, 0);
+}
+
+.links:active {
+  transform: scale(0.95);
+}
